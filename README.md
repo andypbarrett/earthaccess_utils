@@ -7,7 +7,7 @@ returned by `earthaccess.search_datasets` and `earthaccess.search_data`.
 ## Install
 
 ```
-pip install <github-repo>
+pip install https://github.com/andypbarrett/earthaccess_utils.git
 ```
 
 ## Quickstart

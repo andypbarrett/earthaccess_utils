@@ -253,4 +253,9 @@ umm.MetadataSpecification.Version: str
 size: float
 ```
 
-The compact paths can be used to retrieve values using `eathaccess_utils.get_value`
+The compact paths can be used to retrieve values using `eathaccess_utils.get`
+
+```
+earthaccess_utils.get(results[0], "umm.Platforms[0].ShortName")
+'Terra'
+```

@@ -23,7 +23,7 @@ import earthaccess_utils
 `earthaccess.search_datasets` or `earthaccess.search_data` return a list
 of results structures.  Each element of `results` is a Python `dict`.
 
-```
+```python
 results = earthaccess.search_data(
               short_name="MOD10A1",
               count=10,
@@ -33,7 +33,7 @@ results = earthaccess.search_data(
 `earthaccess_utils.print_structure` prints the nested dictionary structure with
 data types.
 
-```
+```python
 earthaccess_utils.print_structure(results[0])
 ```
 
@@ -163,8 +163,8 @@ the paths through the data structure to get a value.
 
 Strings are dictionary keys and numeric types are assumed to be list indices.
 
-```
-earthaccess_utils.print_structure(compact=True)
+```python
+earthaccess_utils.print_structure(results[0], compact=True)
 ```
 
 ```
@@ -255,7 +255,7 @@ size: float
 
 The compact paths can be used to retrieve values using `eathaccess_utils.get`
 
-```
+```python
 earthaccess_utils.get(results[0], "umm.Platforms[0].ShortName")
 'Terra'
 ```

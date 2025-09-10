@@ -15,7 +15,7 @@ pip install <github-repo>
 
 Import `earthaccess` and `earthaccess_utils`
 
-```
+```python
 import earthaccess
 import earthaccess_utils
 ```
@@ -34,7 +34,7 @@ results = earthaccess.search_data(
 data types.
 
 ```
-earthaccess_utils.print_structure()
+earthaccess_utils.print_structure(results[0])
 ```
 
 ```
